@@ -5,5 +5,5 @@ export const TRIAL_DAYS = 7;
 export const SIGNUP_URL = `${APP_URL}/?cadastro=1`;
 
 // Em produção, sem API_URL configurada, usa a API oficial: antes o blog ficava vazio e todo artigo dava 404 em silêncio.
-const DEFAULT_API_URL = process.env.NODE_ENV === "production" ? "https://api.grupoamsfacilita.com.br" : "http://localhost:3333";
+const DEFAULT_API_URL = process.env.NODE_ENV === "production" ? "https://api.controledois.com.br" : "http://localhost:3333";
 export const API_URL = (process.env.API_URL ?? DEFAULT_API_URL).replace(/\/+$/, "");
